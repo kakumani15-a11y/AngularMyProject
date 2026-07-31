@@ -6,6 +6,9 @@
 # Dependencies
 /node_modules
 
+# Angular build cache
+/.angular
+
 # IDEs and editors
 /.idea
 /.vscode
